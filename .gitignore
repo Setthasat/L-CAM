@@ -1,0 +1,7 @@
+polaroid_shots/
+hand_landmarker.task
+
+__pycache__/
+*.py[cod]
+
+.DS_Store
